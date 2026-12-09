@@ -1,0 +1,96 @@
+/* 디자인 토큰 — 4장에서 정한 값 */
+:root {
+  --color-primary: #1F6FEB;
+  --color-text: #1B2230;
+  --color-text-sub: #5A6477;
+  --color-border: #D7DCE5;
+  --color-bg: #F5F7FA;
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --radius-card: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Malgun Gothic", sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: var(--space-sm) var(--space-lg);
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.logo { font-size: 20px; color: var(--color-primary); }
+
+nav a {
+  margin-right: var(--space-md);
+  color: var(--color-text-sub);
+  text-decoration: none;
+  font-size: 16px;
+}
+
+nav a.active { color: var(--color-text); font-weight: bold; }
+
+main { padding: var(--space-lg); }
+
+.intro h2 { font-size: 24px; }
+.sub { color: var(--color-text-sub); font-size: 14px; }
+
+.cards {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.card {
+  flex: 1;
+  background: #FFFFFF;
+  border-radius: var(--radius-card);
+  padding: var(--space-md);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 { font-size: 18px; margin-bottom: var(--space-xs); }
+.card p { font-size: 16px; color: var(--color-text-sub); }
+
+.source {
+  display: inline-block;
+  margin-top: var(--space-sm);
+  color: var(--color-primary);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 0 var(--space-lg) var(--space-lg);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #FFFFFF;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* 화면이 좁아지면 카드를 세로로 쌓는다 */
+@media (max-width: 768px) {
+  .cards { flex-direction: column; }
+  .header { flex-direction: column; align-items: flex-start; gap: var(--space-xs); }
+  main { padding: var(--space-sm); }
+}

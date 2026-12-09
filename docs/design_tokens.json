@@ -1,0 +1,28 @@
+{
+  "color": {
+    "primary": "#1F6FEB",
+    "success": "#0E9F6E",
+    "warning": "#E8900C",
+    "danger": "#D03A52",
+    "text": "#1B2230",
+    "text-sub": "#5A6477",
+    "border": "#D7DCE5",
+    "background": "#F5F7FA"
+  },
+  "font-size": {
+    "title": "24px",
+    "subtitle": "18px",
+    "body": "16px",
+    "caption": "14px"
+  },
+  "spacing": {
+    "xs": "8px",
+    "sm": "16px",
+    "md": "24px",
+    "lg": "40px"
+  },
+  "radius": {
+    "card": "12px",
+    "button": "8px"
+  }
+}

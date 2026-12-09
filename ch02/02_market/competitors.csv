@@ -1,0 +1,6 @@
+item,service_a,service_b,ours
+price,29000,0,9900
+ai_summary,no,yes,yes
+source_count,1,2,4
+mobile,app_only,responsive,responsive
+weakness,expensive,low_accuracy,low_awareness
